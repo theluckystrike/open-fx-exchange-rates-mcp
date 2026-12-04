@@ -1,0 +1,46 @@
+{
+  "name": "open-fx-exchange-rates-mcp",
+  "version": "1.0.1",
+  "description": "Zero-key global FX spot rates across 160+ ISO 4217 currencies with conversion, cross-rate matrix, and multi-quote comparison over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/open-fx-exchange-rates-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/open-fx-exchange-rates-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/open-fx-exchange-rates-mcp/",
+  "bin": {
+    "open-fx-exchange-rates-mcp": "src/stdio.js"
+  },
+  "main": "src/stdio.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "forex",
+    "fx-rates",
+    "currency-converter",
+    "exchange-rates",
+    "fintech",
+    "cloudflare-workers"
+  ]
+}
